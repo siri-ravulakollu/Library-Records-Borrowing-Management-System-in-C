@@ -32,6 +32,7 @@ The Library Records & Borrowing Management System is a menu-driven application d
 To develop an efficient library management application that simplifies book record maintenance and borrowing operations using C programming concepts.
 ## Applications
 Useful for managing book records and borrowing activities in schools, colleges, and libraries.
+
 ## Developed by
 Ravulakollu shirisha
 
